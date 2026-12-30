@@ -1,1 +1,42 @@
 
+{
+    "manifests": {
+        "holsterlabs/asset-bundle": {
+            "manifest": {
+                "bundles": {
+                    "Hl\\AssetBundle\\AssetBundle": ["all"]
+                },
+                "copy-from-recipe": {
+                    "config/": "%CONFIG_DIR%/"
+                }
+            },
+            "files": {
+                "config/packages/hl_assets.yaml": {
+                    "contents": [
+                      "hl_assets:",
+                      "    output_dir: '%kernel.project_dir%/public/processed'",
+                      "    publication_dir: '%kernel.project_dir%/public/_assets'",
+                      "    cache_dir: '%kernel.project_dir%/var/asset-bundle'",
+                      "    retention: 604800 # Seven days; keep longer than your HTML cache lifetime.",
+                      "    version: '1' # Change on deployment, especially when preserving file timestamps.",
+                      "    minify:",
+                      "        css: true",
+                      "        js: true",
+                      "    roots:",
+                      "        app: '%kernel.project_dir%/assets'",
+                      "        # my_extension: '%kernel.project_dir%/vendor/myExt/Resources/assets'",
+                      "",
+                      "when@prod:",
+                      "    hl_assets:",
+                      "        minify:
+                      "            css: true",
+                      "            js: true",
+                      ""
+                    ],
+                    "executable": false
+                }
+            },
+            "ref": "dc239bed2aaf50643fdabf60774a8ddef268a99c"
+        }
+    }
+}
