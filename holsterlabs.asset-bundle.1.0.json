@@ -28,7 +28,7 @@
                       "",
                       "when@prod:",
                       "    hl_assets:",
-                      "        minify:
+                      "        minify:",
                       "            css: true",
                       "            js: true",
                       ""
