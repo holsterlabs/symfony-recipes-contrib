@@ -1,9 +1,11 @@
 {
     "aliases": {
-        "password-policies": "holsterlabs/password-policies"
+        "password-policies": "holsterlabs/password-policies",
+        "asset-bundle": "holsterlabs/asset-bundle"
     },
     "recipes": {
-        "holsterlabs/password-policies": ["1.0"]
+        "holsterlabs/password-policies": ["1.0"],
+        "holsterlabs/asset-bundle": ["1.0"]
     },
     "branch": "master",
     "is_contrib": true,
